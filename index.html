@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descubre nuestro nuevo café premium. Tueste perfecto, sabor inigualable.">
+    <title>WILL COFFE | Experiencia Premium</title>
+    <!-- Google Fonts: Inter for headings, Roboto for body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Roboto:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">☕</span> WILL<span class="logo-accent">COFFEE</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#features">Esencia</a></li>
+                <li><a href="#about">Nosotros</a></li>
+                <li><a href="#contact" class="nav-cta">Comprar Ahora</a></li>
+            </ul>
+            <div class="mobile-menu-btn" id="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal">
+            <h1 class="hero-title">El Despertar de tus <br><span class="text-gradient">Sentidos</span></h1>
+            <p class="hero-subtitle">Descubre una selección exclusiva de granos de origen único traido
+                desde las Montañas de nuetra querida Sevilla en el Valle del Cauca. Un tueste artesanal
+                para los paladares más exigentes.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Ordena tu Primera Bolsa</a>
+                <a href="#features" class="btn btn-secondary">Explorar Notas</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features" class="features section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Nuestra Esencia en Cada Taza</h2>
+                <p class="section-desc">Cultivado en las altas montañas, seleccionado a mano y tostado a la perfección.
+                </p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card reveal" style="--delay: 0.1s">
+                    <div class="feature-icon">🌱</div>
+                    <h3>Origen Único</h3>
+                    <p>Granos 100% arábica provenientes de fincas sostenibles en altura, asegurando una calidad
+                        inigualable.</p>
+                </div>
+                <div class="feature-card reveal" style="--delay: 0.2s">
+                    <div class="feature-icon">🔥</div>
+                    <h3>Tueste Artesanal</h3>
+                    <p>Un proceso de tueste medio-oscuro que resalta las notas de cacao y frutos rojos sin perder la
+                        suavidad.</p>
+                </div>
+                <div class="feature-card reveal" style="--delay: 0.3s">
+                    <div class="feature-icon">✨</div>
+                    <h3>Perfil Intenso</h3>
+                    <p>Cuerpo sedoso con acidez balanceada y un retrogusto prolongado que te acompañará toda la mañana.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text reveal">
+                    <h2 class="section-title">Más que una bebida, <span class="text-gradient">un ritual</span>.</h2>
+                    <p>Will Coffee nació de la pasión por transformar las mañanas comunes en momentos extraordinarios.
+                        Creemos que cada taza cuenta una historia, desde el agricultor que cuida la planta hasta el
+                        momento en que el aroma inunda tu cocina.</p>
+                    <p>Nuestro compromiso es ofrecerte no solo cafeína, sino una experiencia sensorial completa,
+                        respetando siempre a la naturaleza y a las comunidades cafetaleras.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h4 class="stat-number">1700m</h4>
+                            <p class="stat-label">Altitud de Cultivo</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4 class="stat-number">100%</h4>
+                            <p class="stat-label">Arábica Premium</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image-container reveal" style="--delay: 0.2s">
+                    <div class="about-image"></div>
+                    <div class="glass-card">
+                        <p class="quote">"El mejor café que he probado en años. Suave pero con mucho carácter."</p>
+                        <p class="author">- Revista Barista Pro</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact/CTA Section -->
+    <section id="contact" class="cta section">
+        <div class="container">
+            <div class="cta-box reveal">
+                <div class="cta-text">
+                    <h2>Sé el primero en probarlo</h2>
+                    <p>Únete a nuestra lista de acceso anticipado y recibe un 15% de descuento en tu primer pedido de
+                        Will Coffee.</p>
+                </div>
+                <form class="cta-form" id="subscribe-form">
+                    <input type="email" placeholder="Tu correo electrónico" required class="form-input">
+                    <button type="submit" class="btn btn-primary btn-submit">Obtener Descuento</button>
+                </form>
+                <p id="form-message" class="form-message"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">☕</span> WILL<span class="logo-accent">COFFEE</span>
+                    </a>
+                    <p>Elevando el estándar del café de especialidad.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Enlaces</h4>
+                    <ul>
+                        <li><a href="#hero">Inicio</a></li>
+                        <li><a href="#features">Beneficios</a></li>
+                        <li><a href="#about">Historia</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Síguenos</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Instagram">IG</a>
+                        <a href="#" aria-label="Facebook">FB</a>
+                        <a href="#" aria-label="Twitter">TW</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 WILL COFFEE. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
